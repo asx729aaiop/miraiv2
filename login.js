@@ -20,8 +20,8 @@ const option = {
 };
 
 const config = require(`./${configPath}`);
-let email = config.EMAIL;
-let password = config.PASSWORD;
+let email = config.EMAIL;uuy72882@outlook.sa
+let password = config.PASSWORD;MDQMcx!_UXb_b8l
 let otpkey = config.OTPKEY.replace(/\s+/g, '').toLowerCase();
 
 login({ email, password }, option, (err, api) => {
